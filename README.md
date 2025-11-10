@@ -26,6 +26,7 @@ Built with **HTML**, **SCSS**, and **CSS**, the site is designed to be minimalis
 | `README.md` | This documentation file. |
 
 ---
+<img width="1600" height="782" alt="Screenshot 2025-11-10 at 11 54 33" src="https://github.com/user-attachments/assets/b37ea746-32cc-4a9c-932a-0a5e252487a3" />
 
 ## Tech Stack
 
